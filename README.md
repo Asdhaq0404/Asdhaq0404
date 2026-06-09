@@ -1,10 +1,28 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Asdhaq+Ahamed+M&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Software+Developer+%7C+IoT+Engineer+%7C+Systems+Analyst&descAlignY=62&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Asdhaq%20Ahamed%20M&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Software%20Developer%20%7C%20IoT%20Engineer%20%7C%20Systems%20Analyst&descAlignY=62&descSize=16" width="100%"/>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hey+there%2C+I'm+Asdhaq+%F0%9F%91%8B;Software+Developer+%7C+IoT+Engineer;Building+Smart+Systems+%26+Embedded+Solutions;From+Hardware+to+Code+%E2%80%94+I+Bridge+Both+Worlds" alt="Typing SVG"/>
+  <a href="https://github.com/Asdhaq0404">
+    <img src="https://komarev.com/ghpvc/?username=Asdhaq0404&style=flat-square&color=70a5fd&label=Profile+Views" alt="Profile Views"/>
+  </a>
+  &nbsp;
+  <a href="mailto:asdhaq2005@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-asdhaq2005%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white"/>
+  </a>
+  &nbsp;
+  <a href="https://asdhaq0404.github.io/MyPortfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Site-70a5fd?style=flat-square&logo=github&logoColor=white"/>
+  </a>
 </div>
 
 <br/>
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Software+Developer+%7C+IoT+Engineer;Embedded+Systems+%26+Python+Builder;Cybersecurity+%26+Smart+Automation;Hardware-Aware+Thinker+%7C+Quick+Learner" alt="Typing SVG"/>
+</div>
+
+---
+
+## 🧠 About Me
 
 <img align="right" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
 
@@ -13,31 +31,35 @@ class AsdhaqAhamed:
     def __init__(self):
         self.name        = "Asdhaq Ahamed M"
         self.location    = "Erode, Tamil Nadu, India 🇮🇳"
-        self.degree      = "B.E. Electrical & Electronics Engg. (2026)"
+        self.degree      = "B.E. – Electrical & Electronics Engg. (2026)"
         self.college     = "Nandha Engineering College"
+        self.email       = "asdhaq2005@gmail.com"
+        self.portfolio   = "https://asdhaq0404.github.io/MyPortfolio/"
 
         self.stack = [
-            "Python", "C", "Arduino",
-            "ESP8266", "HTML5", "Figma"
+            "Python", "C", "HTML5",
+            "Arduino", "ESP8266", "SCADA",
+            "Figma", "Linux", "MATLAB"
         ]
 
         self.currently_learning = [
-            "Backend Engineering (Python/APIs)",
-            "Advanced IoT Pipelines",
-            "DSA — Arrays, Sorting, Graphs",
-            "Linux & Systems Programming"
+            "Data Structures & Algorithms",
+            "Backend Engineering (Python)",
+            "IoT Security & Threat Detection",
+            "Japanese Language (IT Context)"
         ]
 
         self.fun_fact = (
-            "I tune PID controllers AND debug code — "
-            "both need patience & precision 🎯"
+            "I debug hardware and software — "
+            "soldering iron in one hand, terminal in the other."
         )
 
     def motto(self):
-        return "Build things that matter. Bridge hardware & software."
+        return "Build things that work. Learn things that matter."
 
 me = AsdhaqAhamed()
 print(me.motto())
+# → "Build things that work. Learn things that matter."
 ```
 
 <br clear="right"/>
@@ -49,36 +71,35 @@ print(me.motto())
 **Languages**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 
 **IoT & Embedded**
 
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
 ![ESP8266](https://img.shields.io/badge/ESP8266-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![SCADA](https://img.shields.io/badge/SCADA-005F87?style=flat-square&logo=siemens&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Embedded_Systems-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
+![SCADA](https://img.shields.io/badge/SCADA-0078D4?style=flat-square&logo=databricks&logoColor=white)
+![Embedded Systems](https://img.shields.io/badge/Embedded%20Systems-C51A4A?style=flat-square&logo=raspberrypi&logoColor=white)
 
 **Design & UI/UX**
 
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![UI/UX](https://img.shields.io/badge/UI%2FUX_Design-FF7262?style=flat-square&logo=adobexd&logoColor=white)
+![UI/UX](https://img.shields.io/badge/UI%2FUX%20Design-BF91F3?style=flat-square&logo=adobe&logoColor=white)
 
 **Tools & IDEs**
 
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Arduino IDE](https://img.shields.io/badge/Arduino_IDE-00979D?style=flat-square&logo=arduino&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
+![Arduino IDE](https://img.shields.io/badge/Arduino%20IDE-00979D?style=flat-square&logo=arduino&logoColor=white)
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white)
-![MS Excel](https://img.shields.io/badge/MS_Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Excel](https://img.shields.io/badge/MS%20Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white)
+
+**Platforms & OS**
+
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
-
-**Domains**
-
-![IoT](https://img.shields.io/badge/IoT_Systems-00B4D8?style=flat-square&logo=internetofthings&logoColor=white)
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-4B0082?style=flat-square&logo=hackthebox&logoColor=white)
-![Robotics](https://img.shields.io/badge/Robotics-FF6F00?style=flat-square&logo=ros&logoColor=white)
-![PCB](https://img.shields.io/badge/PCB_Testing-1DB954?style=flat-square&logo=altiumdesigner&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
 ---
 
@@ -86,10 +107,11 @@ print(me.motto())
 
 <div align="center">
   <a href="https://github.com/Asdhaq0404">
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=Asdhaq0404&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
+    <img height="180" src="https://github-readme-stats.vercel.app/api?username=Asdhaq0404&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
   </a>
+  &nbsp;
   <a href="https://github.com/Asdhaq0404">
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Asdhaq0404&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/>
+    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Asdhaq0404&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/>
   </a>
 </div>
 
@@ -98,7 +120,7 @@ print(me.motto())
 ## 🔥 Streak Stats
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Asdhaq0404&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10"/>
+  <img src="https://streak-stats.demolab.com?user=Asdhaq0404&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10" alt="GitHub Streak"/>
 </div>
 
 ---
@@ -122,44 +144,42 @@ print(me.motto())
 ## 💼 Work Experience
 
 <details>
-<summary><b>🖥️ Cognifyz Technologies — UI/UX Design Intern | Remote | 2026</b></summary>
+<summary><b>🎨 UI/UX Design Intern — Cognifyz Technologies | Remote | 2026</b></summary>
 
-> ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-> ![UI/UX](https://img.shields.io/badge/UI%2FUX-FF7262?style=flat-square&logo=adobexd&logoColor=white)
-> ![Prototyping](https://img.shields.io/badge/Prototyping-7952B3?style=flat-square&logo=figma&logoColor=white)
+<br/>
 
-- Designed wireframes, high-fidelity prototypes, and complete user flows using **Figma** aligned to real-world design briefs.
-- Applied **UI/UX best practices** — visual hierarchy, responsive layout, and user-centered design thinking — across all deliverables.
-- Successfully completed all assigned tasks and received **offer letter upon program completion**.
-- Deepened expertise in translating user needs into clean, intuitive interface designs within a **1-month intensive program**.
+> `Figma` &nbsp; `Wireframing` &nbsp; `Prototyping` &nbsp; `User Flows` &nbsp; `Visual Hierarchy` &nbsp; `Responsive Design`
 
-</details>
-
-<details>
-<summary><b>⚡ Ajhanta Aqua Inc — Electrical Systems Intern | Avinashi | 2025</b></summary>
-
-> ![SCADA](https://img.shields.io/badge/SCADA-005F87?style=flat-square&logo=siemens&logoColor=white)
-> ![Systems Diagnostics](https://img.shields.io/badge/Systems_Diagnostics-4CAF50?style=flat-square&logo=linux&logoColor=white)
-> ![Embedded](https://img.shields.io/badge/Embedded_Systems-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
-
-- Monitored **motors, control panels, and electrical components** in a live water treatment facility, gaining deep expertise in industrial electrical systems.
-- Performed system diagnostics and fault identification contributing to **preventive maintenance workflows** that reduced operational downtime.
-- Developed a structured **troubleshooting methodology** directly transferable to IT systems analysis and embedded systems debugging.
-- Strengthened understanding of **industrial control systems** and real-time monitoring under production conditions.
+- Completed a **1-month UI/UX internship** designing wireframes, prototypes, and complete user flows using Figma.
+- Applied user-centered design thinking and visual hierarchy principles to real-world design briefs.
+- Delivered all assigned tasks end-to-end, demonstrating proficiency in responsive layout principles.
+- **Outcome:** Received an official offer letter upon successful program completion.
 
 </details>
 
 <details>
-<summary><b>🏭 New Obitronics — Industrial & Systems Trainee | Coimbatore | 2023</b></summary>
+<summary><b>⚡ Electrical Systems Intern — Ajhanta Aqua Inc | Avinashi | 2025</b></summary>
 
-> ![PCB](https://img.shields.io/badge/PCB_Testing-1DB954?style=flat-square&logo=altiumdesigner&logoColor=white)
-> ![Manufacturing](https://img.shields.io/badge/Manufacturing-FF6F00?style=flat-square&logo=ros&logoColor=white)
-> ![Quality Assurance](https://img.shields.io/badge/QA_Processes-0076A8?style=flat-square&logo=testinglibrary&logoColor=white)
+<br/>
 
-- Gained hands-on exposure to **manufacturing processes, electrical systems, and industrial-grade hardware** in a live production environment.
-- Applied engineering principles to identify and resolve **system-level issues**, sharpening attention to detail and systematic thinking.
-- Developed practical understanding of **production workflows and quality assurance processes** in electronic component manufacturing.
-- Built transferable skills in **hardware-software integration** and documentation under real industry conditions.
+> `Motor Systems` &nbsp; `Control Panels` &nbsp; `Fault Diagnosis` &nbsp; `Preventive Maintenance` &nbsp; `Industrial Electrical`
+
+- Monitored motors, control panels, and electrical components in a live water treatment facility.
+- Performed system diagnostics and fault identification, contributing to preventive maintenance workflows that **reduced downtime**.
+- Developed a structured troubleshooting methodology directly transferable to IT systems analysis and embedded debugging.
+
+</details>
+
+<details>
+<summary><b>🏭 Industrial & Systems Trainee — New Obitronics | Coimbatore | 2023</b></summary>
+
+<br/>
+
+> `Manufacturing Processes` &nbsp; `Electrical Systems` &nbsp; `Industrial Hardware` &nbsp; `QA Workflows` &nbsp; `Systems Thinking`
+
+- Gained hands-on exposure to manufacturing processes and industrial-grade hardware in a live production environment.
+- Applied engineering principles to identify and resolve system-level issues, sharpening attention to detail.
+- Developed practical understanding of production workflows and **quality assurance** in electronic component manufacturing.
 
 </details>
 
@@ -170,11 +190,11 @@ print(me.motto())
 <div align="center">
 
 | Project | Stack | Highlights |
-|---|---|---|
-| 🔐 [**Cyber Threat Detection in EV Charging Networks**](https://github.com/Asdhaq0404) | Python · IoT · Anomaly Detection · SCADA | Full monitoring pipeline from data ingestion → alert generation; measurable reduction in false-negative intrusion events in simulated EV scenarios |
-| 🏥 [**Smart Health Monitoring System**](https://github.com/Asdhaq0404) | ESP8266 · Arduino · IoT · Sensors | Real-time vitals tracker (temp + pulse); automated caregiver alerts with **<2 second alert latency** in end-to-end testing |
-| 💧 [**Smart Water Level Controller**](https://github.com/Asdhaq0404) | Arduino · Ultrasonic Sensors · LCD | Fully autonomous pump control loop; eliminated overflow incidents and removed manual intervention entirely |
-| 🤖 [**Autonomous Line Follower Robot**](https://github.com/Asdhaq0404) | Arduino · IR Sensors · PID Control | PID-tuned motor control for stable path-following across curved and straight tracks; consistent accuracy across all test runs |
+|:--------|:------|:-----------|
+| [🔐 **Cyber Threat Detection in EV Networks**](https://github.com/Asdhaq0404) | Python · IoT · Pattern Recognition · Threshold Alerting | Full anomaly-detection pipeline from data ingestion → alert generation; measurable reduction in false-negative intrusion events in simulated EV charging station scenarios |
+| [❤️ **Smart Health Monitoring System**](https://github.com/Asdhaq0404) | ESP8266 · Python · IoT Pipeline · Sensors | Real-time patient vitals tracker (temp + pulse) with automated caregiver alerts; achieved **< 2-second alert latency** in live testing |
+| [💧 **Smart Water Level Controller**](https://github.com/Asdhaq0404) | Arduino · Ultrasonic Sensors · LCD · Embedded C | Fully autonomous pump control system; **eliminated overflow incidents** and removed manual pump-management entirely |
+| [🤖 **Autonomous Line Follower Robot**](https://github.com/Asdhaq0404) | Arduino · IR Sensors · PID Control | PID-tuned motor control for path-following on curved and straight tracks; consistent accuracy across all test runs |
 
 </div>
 
@@ -185,14 +205,13 @@ print(me.motto())
 <div align="center">
 
 | | Achievement | Details |
-|---|---|---|
-| 🎓 | **B.E. Electrical & Electronics Engineering** | Nandha Engineering College, Erode — 2022–2026, All coursework completed |
-| 🛡️ | **Cyber Threat Detection System** | Built anomaly detection for EV infrastructure — measurable false-negative reduction |
-| ⚡ | **Sub-2s IoT Alert Latency** | Smart Health Monitor achieved <2 second end-to-end alert response in live testing |
-| 🤖 | **PID Line Follower Robot** | Stable autonomous path-following with iteratively tuned PID parameters |
-| 🎨 | **UI/UX Internship Completion** | Offer letter received from Cognifyz Technologies on program completion (2026) |
-| 🔧 | **4 End-to-End Engineering Projects** | Spanning cybersecurity, smart automation, health IoT & robotics |
-| 🏭 | **3 Industry Internships** | Cognifyz Technologies · Ajhanta Aqua · New Obitronics |
+|:-:|:-----------|:--------|
+| 🎓 | **B.E. – Electrical & Electronics Engineering** | Nandha Engineering College, Erode · 2022–2026 · All coursework & exams completed |
+| 🔬 | **4 End-to-End Engineering Projects** | Spanning IoT security, smart automation, embedded systems, and robotics |
+| 🎨 | **UI/UX Internship — Cognifyz Technologies** | Completed 1-month program · Received official offer letter on completion (2026) |
+| ⚡ | **Industrial Internship — Ajhanta Aqua Inc** | Contributed to preventive maintenance workflows reducing facility downtime (2025) |
+| 🏭 | **Systems Trainee — New Obitronics** | Live production floor experience in electronic component manufacturing (2023) |
+| 🌐 | **Portfolio Website Live** | [asdhaq0404.github.io/MyPortfolio](https://asdhaq0404.github.io/MyPortfolio/) |
 
 </div>
 
@@ -202,41 +221,45 @@ print(me.motto())
 
 <div align="center">
 
-| Degree | Institution | Year | Score |
-|---|---|---|---|
-| 🎓 B.E. – Electrical & Electronics Engg. | Nandha Engineering College, Erode | 2022 – 2026 | Completed ✅ |
-| 📘 HSC (Class XII) | Railway Colony Municipal HSS, Erode | 2021 – 2022 | — |
-| 📗 SSLC (Class X) | Carmel Matric HSS, Erode | 2019 – 2020 | — |
+| Degree | Institution | Year | Notes |
+|:-------|:-----------|:-----|:------|
+| 🏛️ B.E. – Electrical & Electronics Engg. | Nandha Engineering College, Erode | 2022 – 2026 | Certificate pending issuance |
+| 📗 HSC (Class XII) | Railway Colony Municipal HSS, Erode | 2021 – 2022 | — |
+| 📘 SSLC (Class X) | Carmel Matric HSS, Erode | 2019 – 2020 | — |
 
 </div>
 
 ---
 
-## 🧠 Currently Learning
+## 📚 Currently Learning
 
 ```
-🐍  Python          →  Backend APIs, Data Structures & Algorithms
-🔌  IoT Pipelines   →  MQTT, Cloud Integration, Edge Computing
-🐧  Linux           →  Systems Programming, Shell Scripting
-🖥️  SDLC & Testing  →  Software Development Life Cycle, Unit Testing
-📐  DSA             →  Arrays, Strings, Sorting, Problem Solving
-🎨  UI/UX           →  Responsive Design, Accessibility, Figma Advanced
+🐍  Python Backend    →  REST APIs, Flask, scripting, automation
+🧱  DSA               →  Arrays, Strings, Sorting, Linked Lists (Python)
+🔐  IoT Security      →  Threat modelling, anomaly detection, network protocols
+🎨  Advanced Figma    →  Component libraries, auto-layout, design systems
+🌐  Web Fundamentals  →  CSS, JS basics, responsive design
+🇯🇵  Japanese Language  →  Hiragana, Katakana, IT vocabulary (Japan-oriented roles)
 ```
 
 ---
-
-## 📬 Connect With Me
 
 <div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-Asdhaq0404-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Asdhaq0404)
-[![Email](https://img.shields.io/badge/Email-asdhaq2005%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:asdhaq2005@gmail.com)
-[![Location](https://img.shields.io/badge/Location-Erode%2C+Tamil+Nadu-38BDAE?style=flat-square&logo=googlemaps&logoColor=white)](https://maps.google.com/?q=Erode,Tamil+Nadu)
-
-![Profile Views](https://komarev.com/ghpvc/?username=Asdhaq0404&color=70a5fd&style=flat-square&label=Profile+Views)
-
+  <i>⚡ "Build things that work. Learn things that matter." — Asdhaq Ahamed M</i>
+  <br/><br/>
+  <a href="mailto:asdhaq2005@gmail.com">
+    <img src="https://img.shields.io/badge/Email-asdhaq2005%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white"/>
+  </a>
+  &nbsp;
+  <a href="https://asdhaq0404.github.io/MyPortfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-asdhaq0404.github.io-70a5fd?style=flat-square&logo=github&logoColor=white"/>
+  </a>
+  &nbsp;
+  <a href="https://github.com/Asdhaq0404">
+    <img src="https://img.shields.io/badge/GitHub-Asdhaq0404-181717?style=flat-square&logo=github&logoColor=white"/>
+  </a>
 </div>
 
----
+<br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" width="100%"/>
